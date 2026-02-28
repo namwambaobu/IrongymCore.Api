@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.3" />
+        <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
+        <PackageReference Include="Serilog.Enrichers.Environment" Version="3.0.1" />
+        <PackageReference Include="Serilog.Enrichers.Thread" Version="4.0.0" />
+        <PackageReference Include="Serilog.Settings.Configuration" Version="10.0.0" />
+        <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+        <PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+        <PackageReference Include="Serilog.Sinks.Seq" Version="9.0.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Database\Migrations\" />
+      <Folder Include="Features\Appointments\" />
+      <Folder Include="Features\Branches\" />
+      <Folder Include="Features\Equipment\" />
+      <Folder Include="Features\GymOrganizations\" />
+      <Folder Include="Features\Inventory\" />
+      <Folder Include="Features\MembershipPlans\" />
+      <Folder Include="Features\Memberships\" />
+      <Folder Include="Features\Members\" />
+      <Folder Include="Features\Staff\" />
+      <Folder Include="Shared\DTOs\" />
+      <Folder Include="Shared\Enums\" />
+      <Folder Include="Shared\Pagination\" />
+    </ItemGroup>
+
+</Project>
